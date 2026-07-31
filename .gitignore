@@ -1,0 +1,15 @@
+# Node.js
+backend-simulation/node_modules/
+backend-simulation/package-lock.json
+npm-debug.log
+
+# Environment Variables
+.env
+.env.local
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# Database specific (if running local docker volumes)
+pgdata/
